@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: HoT AutoScrap
+## Notes: Automatically scraps equipment in the HoT forge.
+## Author: HoT Addon Workshop
+## Version: 1.2.0
+## SavedVariables: HoTAutoScrapDB
+## X-Category: Utility
+## IconTexture: Interface\Icons\INV_Enchant_Disenchant
+
+HoTAutoScrap.lua
